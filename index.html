@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Caleb Miguel Flores</title>
-<meta name="description" content="Caleb Miguel Flores — architecture and design. Selected works.">
+<title>Caleb Miguel R. Flores</title>
+<meta name="description" content="Caleb Miguel R. Flores — architecture and design. Selected works.">
 <style>
   :root{
     --ink:#111; --mute:#8a8a8a; --line:#e6e6e6; --bg:#fff; --panel:#f4f4f4;
@@ -152,7 +152,7 @@
 <body>
 
 <header>
-  <a class="brand" href="#projects">Caleb Miguel Flores <span>&nbsp;Architecture &amp; Design</span></a>
+  <a class="brand" href="#projects">Caleb Miguel R. Flores <span>&nbsp;Architecture &amp; Design</span></a>
   <span id="crumb" hidden></span>
   <nav>
     <a href="#projects" data-nav="projects">Projects</a>
@@ -177,7 +177,7 @@
 
   <div class="view" id="v-about">
     <div class="about">
-      <p class="big">Caleb Miguel Flores is an architecture student at the University of California, Berkeley. His work moves between buildings, pavilions and installations, using memory, material and light as the starting point for form.</p>
+      <p class="big">Caleb Miguel R. Flores is an architecture student at the University of California, Berkeley. He approaches architecture as a multidisciplinary practice, drawing on art, film, literature and philosophy to shape how space is imagined and experienced.</p>
       <div></div>
     </div>
     <div class="about">
@@ -185,7 +185,9 @@
         <h2>Education</h2>
         <ul>
           <li><span>2026–2028</span><span>B.A. Architecture, University of California, Berkeley (expected Spring 2028)</span></li>
-          <li><span>2024–2026</span><span>A.A. Architecture and Humanities, Pasadena City College — Summa Cum Laude, Dean’s List</span></li>
+          <li><span>2024–2026</span><span>A.A. Architecture, Pasadena City College</span></li>
+          <li><span>2024–2026</span><span>A.A. Humanities, Pasadena City College</span></li>
+          <li><span>Honors</span><span>Summa Cum Laude, Dean’s List — Pasadena City College</span></li>
         </ul>
       </section>
       <section>
@@ -198,32 +200,21 @@
       <section>
         <h2>Contact</h2>
         <ul>
-          <li><span>Email</span><a href="mailto:calebmiguel39@gmail.com">calebmiguel39@gmail.com</a></li>
+          <li><span>Email</span><a href="mailto:calebmiguelf@berkeley.edu">calebmiguelf@berkeley.edu</a></li>
+          <li><span></span><a href="mailto:calebmiguel39@gmail.com">calebmiguel39@gmail.com</a></li>
+          <li><span>Phone</span><a href="tel:+14243338894">(424) 333-8894</a></li>
           <li><span>Based in</span><span>Pasadena / Berkeley, CA</span></li>
         </ul>
       </section>
     </div>
     <div class="about">
       <section>
-        <h2>Coursework</h2>
-        <ul>
-          <li><span>UC Berkeley</span><span>ARCH 100A Fundamentals of Architectural Design</span></li>
-          <li><span>UC Berkeley</span><span>ARCH 130 Intro to Architectural Design Theory and Criticism</span></li>
-          <li><span>Fall 2025</span><span>ARCH 020B Architectural Design — Gregory Zamora</span></li>
-          <li><span>Spring 2025</span><span>ARCH 020A Architectural Design — Gregory Zamora</span></li>
-          <li><span>Spring 2025</span><span>ARCH 014 Materials &amp; Construction — Mark Ng</span></li>
-          <li><span>Fall 2024</span><span>ARCH 010B Design Fundamentals — Benjamin Warwas</span></li>
-          <li><span>Spring 2024</span><span>ARCH 010A Design Fundamentals — Benjamin Warwas</span></li>
-          <li><span>Spring 2024</span><span>ARCH 012A Visual Communications I — Ashley Gordon</span></li>
-        </ul>
-      </section>
-      <section>
         <h2>Skills</h2>
         <ul>
           <li><span>Modeling</span><span>Rhino, Grasshopper, AutoCAD, SketchUp</span></li>
-          <li><span>Rendering</span><span>D5 Render, Lumion, Enscape</span></li>
+          <li><span>Rendering</span><span>V-Ray, D5 Render, Lumion, Enscape</span></li>
           <li><span>Graphics</span><span>Photoshop, Illustrator, InDesign, Lightroom</span></li>
-          <li><span>Making</span><span>Physical modeling, hand drawing, wood joinery</span></li>
+          <li><span>Making</span><span>Physical modeling, hand drawing, woodworking, wood shop</span></li>
         </ul>
       </section>
       <section>
@@ -236,7 +227,7 @@
   </div>
 </main>
 
-<footer><span>© 2026 Caleb Miguel Flores</span><a href="#projects" onclick="window.scrollTo(0,0)">Top</a></footer>
+<footer><span>© 2026 Caleb Miguel R. Flores</span><a href="#projects" onclick="window.scrollTo(0,0)">Top</a></footer>
 <img class="peek" id="peek" alt="">
 <div class="lb" id="lb"><div class="lb-top"><span id="lb-c"></span><button id="lb-x">Close</button></div>
 <div class="lb-img"><img id="lb-i" alt=""></div>
@@ -397,9 +388,9 @@ function route(){
   document.querySelectorAll('.view').forEach(v=>v.classList.remove('on'));
   let key=h;
   if(p){ $('#v-project').innerHTML=project(p); $('#v-project').classList.add('on'); key='projects';
-         $('#crumb').textContent=p.n+' '+p.title; document.title=p.title+' — Caleb Miguel Flores'; }
-  else if(h==='about'){ $('#v-about').classList.add('on'); $('#crumb').textContent='About'; document.title='About — Caleb Miguel Flores'; }
-  else { $('#v-projects').classList.add('on'); key='projects'; $('#crumb').textContent=''; document.title='Caleb Miguel Flores'; }
+         $('#crumb').textContent=p.n+' '+p.title; document.title=p.title+' — Caleb Miguel R. Flores'; }
+  else if(h==='about'){ $('#v-about').classList.add('on'); $('#crumb').textContent='About'; document.title='About — Caleb Miguel R. Flores'; }
+  else { $('#v-projects').classList.add('on'); key='projects'; $('#crumb').textContent=''; document.title='Caleb Miguel R. Flores'; }
   document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.nav===key));
   peek.classList.remove('on');
   window.scrollTo(0,0);
