@@ -91,6 +91,8 @@
   .gal.dw .box{background:#fff;padding:0 5%}
   .gal.dw .solo .box{background:#fff}
   .gal.dw .box img{object-fit:contain;mix-blend-mode:multiply}
+  .gal.three{grid-template-columns:repeat(3,1fr)}
+  .gal.three .box{aspect-ratio:1/1}
   .gal .wide{grid-column:1 / -1}
   .gal .wide .box{aspect-ratio:auto}
   .gal .wide .box img{height:auto}
@@ -149,7 +151,7 @@
     .grid{grid-template-columns:1fr;gap:40px}
     .row{grid-template-columns:30px 1fr auto}
     .row .t{display:none}
-    .gal{grid-template-columns:1fr;gap:32px}
+    .gal,.gal.three{grid-template-columns:1fr;gap:32px}
     .peek{display:none}
   }
 </style>
@@ -251,6 +253,7 @@ const P = [
     'The lounge attaches to one of the hall’s east entry doors and opens onto the courtyard. Within its single volume it holds a study and lounge area, a café, restrooms, storage, mechanical space and bike storage reached from outside.',
     'The design began from two images, each translated into a precise line drawing: one set the strategy for the plan, the other the formal ideas for the section. A diagonal cut runs through both rooms, organizing the plan and slicing the roof.',
     'Walls are treated only as solid. Every door, window and skylight is a subtraction from that mass, letting light into the outer room through windows and into the inner room from above.'],
+   process:[['00-assigned-a7','Assigned image (A7)'],['00-abstraction-1','Abstraction, first version'],['00-abstraction-final','Solid / void abstraction, final']],
    images:[['00-model-aerial','Model, aerial view'],['00-model-top','Model, plan view'],['00-model-entry','Model, courtyard entry'],['00-model-detail','Model, opening detail']],
    drawings:[['00-site','Site plan'],['00-plan','Floor plan'],['00-short','Short section'],['00-long','Long section']]},
  { id:'in-memory', n:'02', title:'In Memory', type:'Multi-site resilience network',
@@ -360,13 +363,13 @@ $('#list').addEventListener('mouseleave',()=>peek.classList.remove('on'));
 function project(p){
   const i=P.indexOf(p), prev=P[(i+P.length-1)%P.length], next=P[(i+1)%P.length];
   let fn=0;
-  const gal=(list,dw)=>{
+  const gal=(list,dw,three)=>{
     const nw=list.filter(([k])=>!WIDE.includes(k)), w=list.filter(([k])=>WIDE.includes(k));
-    const solo=nw.length%2?nw[nw.length-1][0]:null;
+    const solo=!three&&nw.length%2?nw[nw.length-1][0]:null;
     return [...nw,...w].map(([k,c])=>{fn++;return `<figure class="${WIDE.includes(k)?'wide':k===solo?'wide solo':''}" data-k="${k}" data-c="${c}">
      <div class="box"><img loading="lazy" src="${src(k)}" alt="${c}"></div><figcaption><span>${String(fn).padStart(2,'0')}</span><span>${c}</span></figcaption></figure>`}).join('')};
-  const sec=(name,list,dw)=>list.length?`<div class="sec"><h3>${name}<span>${list.length}</span></h3><span class="hint">Click to enlarge</span></div>
-     <div class="gal ${dw?'dw':''}">${gal(list,dw)}</div>`:'';
+  const sec=(name,list,dw,three)=>(list||[]).length?`<div class="sec"><h3>${name}<span>${list.length}</span></h3><span class="hint">Click to enlarge</span></div>
+     <div class="gal ${dw?'dw':''} ${three?'three':''}">${gal(list,dw,three)}</div>`:'';
   const subs=p.subs?`<div class="subs">${p.subs.map(([t,u,d])=>`<div><h4>${t}<span>${u}</span></h4><p>${d}</p></div>`).join('')}</div>`:'';
   return `
    <div class="p-head"><h1><span class="n">${p.n}</span>${p.title}</h1><span class="crumb">${p.type}</span><span></span></div>
@@ -383,7 +386,7 @@ function project(p){
      </dl>
      <div class="text"><p class="lede">${p.lede}</p>${p.text.map(t=>`<p>${t}</p>`).join('')}${subs}</div>
    </div>
-   ${sec('Images',p.images)}${sec('Drawings',p.drawings,true)}
+   ${sec('Process',p.process,true,true)}${sec('Images',p.images)}${sec('Drawings',p.drawings,true)}
    <div class="pager">
      <a href="#${prev.id}"><small>Previous</small>${prev.n} ${prev.title}</a>
      <a href="#${next.id}"><small>Next</small>${next.n} ${next.title}</a>
