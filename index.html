@@ -125,6 +125,8 @@
   .about li{display:grid;grid-template-columns:96px 1fr;gap:8px;padding:6px 0;border-bottom:1px solid var(--line)}
   .about li span:first-child{color:var(--mute)}
   .note{color:var(--mute)}
+  .portrait{align-self:start;max-width:340px;justify-self:end;width:100%}
+  .portrait img{aspect-ratio:4/5;object-fit:cover;background:none}
 
   footer{display:flex;justify-content:space-between;color:var(--mute);
          padding:calc(var(--pad)*3) var(--pad) var(--pad)}
@@ -135,6 +137,7 @@
     .row .c{display:none}
     .p-head,.p-body,.about{grid-template-columns:1fr}
     .text,.about .big{grid-column:auto}
+    .portrait{justify-self:start;max-width:260px}
     .sec,.subs{grid-template-columns:1fr}
     header{grid-template-columns:1fr auto}
     nav{grid-column:2}
@@ -178,7 +181,7 @@
   <div class="view" id="v-about">
     <div class="about">
       <p class="big">Caleb Miguel R. Flores is an architecture student at the University of California, Berkeley. He approaches architecture as a multidisciplinary practice, drawing on art, film, literature and philosophy to shape how space is imagined and experienced.</p>
-      <div></div>
+      <figure class="portrait"><img src="img/portrait.jpg" alt="Portrait of Caleb Miguel R. Flores"></figure>
     </div>
     <div class="about">
       <section>
