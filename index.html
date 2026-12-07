@@ -4,11 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Caleb Miguel R. Flores</title>
-<meta name="color-scheme" content="dark">
 <meta name="description" content="Caleb Miguel R. Flores — architecture and design. Selected works.">
 <style>
   :root{
-    --ink:#f2f2f0; --mute:#8a8a88; --line:#2a2a2a; --bg:#000; --panel:#111;
+    --ink:#111; --mute:#8a8a8a; --line:#e6e6e6; --bg:#fff; --panel:#f4f4f4;
     --f:"Helvetica Neue", Helvetica, Arial, sans-serif;
     --pad:clamp(16px,2.2vw,32px);
   }
@@ -22,7 +21,7 @@
 
   /* header */
   header{position:fixed;inset:0 0 auto 0;z-index:20;display:grid;grid-template-columns:1fr 1fr 1fr;
-         align-items:baseline;padding:var(--pad);background:rgba(0,0,0,.9);
+         align-items:baseline;padding:var(--pad);background:rgba(255,255,255,.94);
          backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
   .brand{font-weight:500}
   .brand span{color:var(--mute);font-weight:400}
@@ -250,12 +249,12 @@ const P = [
  { id:'house-of-houses', n:'01', title:'House of Houses', type:'Residence for visiting researchers',
    place:'Berkeley Hills, California', year:'2026', term:'Fall 2026',
    course:'ARCH 100A Fundamentals of Architectural Design', school:'UC Berkeley', inst:'Ajay Manthripragada', team:'Individual',
-   hero:'hh-render-a', heroContain:true, lede:'A three-story residence for visiting researchers at Lawrence Berkeley National Laboratory: six 800-square-foot units and a shared common room on a sloped site in the Berkeley hills.',
+   hero:'hh-exterior', lede:'A three-story residence for visiting researchers at Lawrence Berkeley National Laboratory: six 800-square-foot units and a shared common room on a sloped site in the Berkeley hills.',
    text:[
     'Researchers arrive in rotation for short stays, so the building balances six private units with a flexible common room for collective use. Each unit holds a bedroom, kitchen, living space and full bath, with two units accessible at ground level.',
     'A central stair core ties the three levels together, and angled cuts in the roof bring daylight down through the circulation, as the interior perspectives show.',
     'Following the studio’s approach to representation, the plans, sections and elevations are line only, without hatch or tone, and the perspectives work through light, shadow and texture rather than color or material.'],
-   images:[['hh-render-a','Interior perspective'],['hh-render-b','Interior perspective']],
+   images:[['hh-exterior','Exterior perspective'],['hh-render-a','Interior perspective'],['hh-render-b','Interior perspective']],
    drawings:[['hh-plan-a.png','Roof plan'],['hh-plan-b.png','Third floor plan'],['hh-plan-c.png','Second floor plan'],['hh-plan-d.png','Ground floor plan'],
      ['hh-oblique.png','Zero-degree oblique'],['hh-section-a.png','Section'],['hh-section-b.png','Section'],['hh-elev-a.png','Elevation'],['hh-elev-b.png','Elevation']]},
  { id:'room-in-room', n:'02', title:'Room in Room', type:'Student lounge',
