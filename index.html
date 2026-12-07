@@ -74,6 +74,7 @@
   .p-head h1 .n{color:var(--mute);font-weight:400;margin-right:14px}
   .hero{margin:0 calc(var(--pad)*-1);}
   .hero img{max-height:86vh;object-fit:cover}
+  .hero.contain img{height:86vh;object-fit:contain;background:none}
   .p-body{display:grid;grid-template-columns:1fr 1fr 1fr;gap:var(--pad);margin:var(--pad) 0 calc(var(--pad)*3)}
   dl{display:grid;grid-template-columns:96px 1fr;row-gap:3px;align-self:start}
   dt{color:var(--mute)}
@@ -246,7 +247,18 @@
 
 <script>
 const P = [
- { id:'room-in-room', n:'01', title:'Room in Room', type:'Student lounge',
+ { id:'house-of-houses', n:'01', title:'House of Houses', type:'Residence for visiting researchers',
+   place:'Berkeley Hills, California', year:'2026', term:'Fall 2026',
+   course:'ARCH 100A Fundamentals of Architectural Design', school:'UC Berkeley', inst:'Ajay Manthripragada', team:'Individual',
+   hero:'hh-render-a', heroContain:true, lede:'A three-story residence for visiting researchers at Lawrence Berkeley National Laboratory: six 800-square-foot units and a shared common room on a sloped site in the Berkeley hills.',
+   text:[
+    'Researchers arrive in rotation for short stays, so the building balances six private units with a flexible common room for collective use. Each unit holds a bedroom, kitchen, living space and full bath, with two units accessible at ground level.',
+    'A central stair core ties the three levels together, and angled cuts in the roof bring daylight down through the circulation, as the interior perspectives show.',
+    'Following the studio’s approach to representation, the plans, sections and elevations are line only, without hatch or tone, and the perspectives work through light, shadow and texture rather than color or material.'],
+   images:[['hh-render-a','Interior perspective'],['hh-render-b','Interior perspective']],
+   drawings:[['hh-plan-a.png','Roof plan'],['hh-plan-b.png','Third floor plan'],['hh-plan-c.png','Second floor plan'],['hh-plan-d.png','Ground floor plan'],
+     ['hh-oblique.png','Zero-degree oblique'],['hh-section-a.png','Section'],['hh-section-b.png','Section'],['hh-elev-a.png','Elevation'],['hh-elev-b.png','Elevation']]},
+ { id:'room-in-room', n:'02', title:'Room in Room', type:'Student lounge',
    place:'Bauer Wurster Hall, UC Berkeley', year:'2026', term:'Fall 2026',
    course:'ARCH 100A Fundamentals of Architectural Design', school:'UC Berkeley', inst:'Ajay Manthripragada', team:'Individual',
    hero:'00-hero', lede:'A 2,000-square-foot student lounge for Bauer Wurster Hall, developed from a single assigned image and organized as one room nested inside another.',
@@ -254,10 +266,10 @@ const P = [
     'The project began with a low-resolution photograph of dark horizontal bands. The first abstraction disciplined it into line: each band became a slightly tapering strip set against a regulating grid, the dark blocks became three framed rectangles, and a single diagonal was drawn across the whole field.',
     'The final abstraction reread those lines as solid and void. The strips thicken into mass, the framed rectangles open into a void, and the diagonal slices through every band. Carried into plan, the bands become the thick walls of the outer room, the void becomes the space of the inner room, and the diagonal survives as a cut running through both rooms and the roof.',
     'The lounge attaches to an east entry of Bauer Wurster Hall and opens onto the courtyard, holding a study area, café, restrooms, storage, mechanical space and bike storage within a single volume. Walls are treated only as solid: every door, window and skylight is a subtraction from that mass, bringing light into the outer room through windows and into the inner room from above.'],
-   process:[['00-assigned-a7','Assigned image'],['00-abstraction-1','Abstraction'],['00-abstraction-final','Solid / void abstraction, final']],
+   process:[['00-assigned-a7','Assigned image'],['00-abstraction-1.png','Abstraction'],['00-abstraction-final.png','Solid / void abstraction, final']],
    images:[['00-model-aerial','Model'],['00-model-top','Model'],['00-model-entry','Model'],['00-model-detail','Model']],
-   drawings:[['00-site','Site plan'],['00-plan','Floor plan'],['00-short','Short section'],['00-long','Long section']]},
- { id:'in-memory', n:'02', title:'In Memory', type:'Multi-site resilience network',
+   drawings:[['00-site.png','Site plan'],['00-plan.png','Floor plan'],['00-short.png','Short section'],['00-long.png','Long section']]},
+ { id:'in-memory', n:'03', title:'In Memory', type:'Multi-site resilience network',
    place:'Pasadena & Altadena, California', year:'2025', term:'Fall 2025',
    course:'ARCH 020B Architectural Design', inst:'Gregory Zamora', team:'Individual', shown:'PLAT|FORM 2026, Gensler Los Angeles',
    hero:'01-hero', lede:'A three-building resilience network for Pasadena and Altadena — a community center, an emergency response center, and a housing and small-business incubator — designed in response to the Eaton Fire.',
@@ -272,9 +284,9 @@ const P = [
    images:[['01-interior','Main Site, interior'],['01-sata','Satellite A, exterior'],['01-sata-corridor','Satellite A, passage'],
      ['01-satb-interior','Satellite B, interior'],['01-satb','Satellite B, exterior'],['01-collage','Site research collage']],
    drawings:[['01-map','Network map'],['01-altadena','Altadena, remaining and destroyed structures'],['01-siteplan','Main Site, site plan'],
-     ['01-iso','Main Site, isometric view'],['01-plans','Main Site, floor plans 1 and 3'],['01-axon','Main Site, exploded axonometric'],
-     ['01-section','Main Site, section A'],['01-sata-plans','Satellite A, floor plans 1 and 2'],['01-satb-plans','Satellite B, floor plans 1 and 2']]},
- { id:'vapor-water-ice', n:'03', title:'Vapor Water Ice', type:'Mixed-use housing and commercial',
+     ['01-iso','Main Site, isometric view'],['01-plans','Main Site, floor plans 1 and 3'],['01-axon.png','Main Site, exploded axonometric'],
+     ['01-section','Main Site, section A'],['01-sata-plans','Satellite A, floor plans 1 and 2'],['01-satb-plans.png','Satellite B, floor plans 1 and 2']]},
+ { id:'vapor-water-ice', n:'04', title:'Vapor Water Ice', type:'Mixed-use housing and commercial',
    place:'Pasadena, California', year:'2025', term:'Spring 2025',
    course:'ARCH 020A Architectural Design', inst:'Gregory Zamora', team:'Team',
    hero:'02-hero', lede:'A mixed-use residential and commercial building in Pasadena that answers the threat of urban fire by taking water as its conceptual basis.',
@@ -283,10 +295,10 @@ const P = [
     'In the commercial level, bifold doors blur interior and exterior while ribbed glass gives the sense of moving through vapor or steam; it is the building’s point of connection with the city.'],
    images:[['02-commercial','Commercial space'],['02-community','Community room'],['02-apartments','Apartments, exterior'],
      ['02-model','Physical model, 1/16" = 1\'-0"']],
-   drawings:[['02-site','Site plan'],['02-process','Formal process — carve, shift, cut, offset'],['02-plans','Floor plans -1 and 0'],
-     ['02-circulation','Exploded axonometric, circulation'],['02-sectional','Sectional diagram — mist, water, ice'],
-     ['02-materials','Program and materials'],['02-section','Section 1']]},
- { id:'take-pavilion', n:'04', title:'Take', type:'Prefabricated pavilion',
+   drawings:[['02-site','Site plan'],['02-process.png','Formal process — carve, shift, cut, offset'],['02-plans.png','Floor plans -1 and 0'],
+     ['02-circulation.png','Exploded axonometric, circulation'],['02-sectional.png','Sectional diagram — mist, water, ice'],
+     ['02-materials','Program and materials'],['02-section.png','Section 1']]},
+ { id:'take-pavilion', n:'05', title:'Take', type:'Prefabricated pavilion',
    place:'—', year:'2025', term:'Spring 2025',
    course:'ARCH 014 Materials and Construction', inst:'Mark Ng', team:'Individual + Team',
    hero:'03-hero', lede:'A cantilevered pavilion built from only two adjacent walls and a roof — a tranquil space for introspection that can be prefabricated, transported and disassembled.',
@@ -297,7 +309,7 @@ const P = [
    images:[['03-final','Final iteration, 3" = 1\'-0" (team portion)'],['03-it1','Iteration 1, 1/4" = 1\'-0"'],
      ['03-it2','Iteration 2, 1/4" = 1\'-0"'],['03-it3','Iteration 3, 3" = 1\'-0" section model'],['03-it4','Iteration 4, 1/2" = 1\'-0" section model']],
    drawings:[]},
- { id:'readymade-residences', n:'05', title:'Readymade Residences', type:'Small-lot housing',
+ { id:'readymade-residences', n:'06', title:'Readymade Residences', type:'Small-lot housing',
    place:'Silver Lake, Los Angeles', year:'2024', term:'Fall 2024',
    course:'ARCH 010B Design Fundamentals', inst:'Benjamin Warwas', team:'Individual',
    hero:'06-perspsection', heroDraw:true, lede:'Small-lot housing based on the bungalow court — two ADUs and a duplex of two single-family dwellings — that looks familiar outside and reveals its complexity within.',
@@ -305,9 +317,9 @@ const P = [
     'Two precedents frame the project: Adolf Loos’ Raumplan and Marcel Duchamp’s Readymades. Following Duchamp’s act of selecting the ordinary and placing it in an artistic context, the project adopts the Mission Revival style — an icon of Los Angeles bungalow courts — as its exterior.',
     'Inside, the Raumplan’s level changes and varied ceiling heights create a complex spatial interior, setting up a deliberate tension between façade and organization.'],
    images:[['06-hero-bw','Model, 1/8" = 1\'-0"'],['06-model1','Model, 1/8" = 1\'-0"'],['06-model2','Model detail']],
-   drawings:[['06-axon','Private vs. public'],['06-site','Site plan (floor plan 1), Berkeley Ave'],
-     ['06-sections','ADU and duplex, short sections and floor plans 2']]},
- { id:'church-in-light', n:'06', title:'Church in Light', type:'Church',
+   drawings:[['06-axon.png','Private vs. public'],['06-site.png','Site plan (floor plan 1), Berkeley Ave'],
+     ['06-sections.png','ADU and duplex, short sections and floor plans 2']]},
+ { id:'church-in-light', n:'07', title:'Church in Light', type:'Church',
    place:'—', year:'2024', term:'Spring 2024',
    course:'ARCH 010A Design Fundamentals', inst:'Benjamin Warwas', team:'Individual',
    hero:'04-hero', lede:'A church that subverts the nave, narthex and sanctuary, built from a collage of three everyday objects: a pear, a roll of tape and a cup.',
@@ -315,20 +327,20 @@ const P = [
     'The pear becomes the nave, a void within the solid mass. The cup becomes the sanctuary and its courtyard, enclosing the nave and admitting natural light. The tape becomes the narthex — a ramp wrapping the whole building for a slow, contemplative approach before service.',
     'By working the transitions between spaces through light and darkness, the church becomes a place for contemplation and introspection.'],
    images:[['04-int1','Interior'],['04-int2','Courtyard'],['04-model','Physical model, 1/16" = 1\'-0"']],
-   drawings:[['04-objects','Pear, tape, cup — nave, narthex, sanctuary'],['04-axon','Exploded axonometric'],['04-plan','Floor plan'],['04-section','Short section']]},
- { id:'faux-liage', n:'07', title:'Faux-liage', type:'Public installation',
+   drawings:[['04-objects','Pear, tape, cup — nave, narthex, sanctuary'],['04-axon','Exploded axonometric'],['04-plan.png','Floor plan'],['04-section.png','Short section']]},
+ { id:'faux-liage', n:'08', title:'Faux-liage', type:'Public installation',
    place:'—', year:'2024', term:'Spring 2024',
    course:'ARCH 012A Visual Communications I', inst:'Ashley Gordon', team:'Individual',
    hero:'05-hero', lede:'A public installation drawn from the way people move through and under foliage — to walk through, look through, sit beneath, and watch light and shadow.',
    text:[
     'The structure aggregates small modular units that stack and pack together. Vertical and horizontal openings are placed to allow free movement and airflow, and to open sightlines through the pavilion at every scale.'],
    images:[['05-collage','Approach']],
-   drawings:[['05-zoning','Zoning — through, above, below'],['05-layers','Operative layers'],['05-plan','Floor plan'],['05-elev','Elevations and sections']]},
+   drawings:[['05-zoning','Zoning — through, above, below'],['05-layers','Operative layers'],['05-plan.png','Floor plan'],['05-elev.png','Elevations and sections']]},
 ];
 
 const $=s=>document.querySelector(s);
-const WIDE=['00-long','01-section','02-section','02-sectional','04-section','05-elev','06-site','06-sections'];
-const src=k=>'img/'+k+'.jpg';
+const WIDE=['hh-section-a.png','hh-section-b.png','hh-elev-a.png','hh-elev-b.png','00-long.png','01-section','02-section.png','02-sectional.png','04-section.png','05-elev.png','06-site.png','06-sections.png'];
+const src=k=>'img/'+k+(/\.(png|jpg|webp)$/.test(k)?'':'.jpg');
 const fig=(k,c,cls='')=>`<figure class="plate ${cls}"><img loading="lazy" src="${src(k)}" alt="${c||''}">${c?`<figcaption>${c}</figcaption>`:''}</figure>`;
 
 // index
@@ -374,7 +386,7 @@ function project(p){
   const subs=p.subs?`<div class="subs">${p.subs.map(([t,u,d])=>`<div><h4>${t}<span>${u}</span></h4><p>${d}</p></div>`).join('')}</div>`:'';
   return `
    <div class="p-head"><h1><span class="n">${p.n}</span>${p.title}</h1><span class="crumb">${p.type}</span><span></span></div>
-   <div class="hero"><img src="${src(p.hero)}" alt="${p.title}"></div>
+   <div class="hero${p.heroContain?' contain':''}"><img src="${src(p.hero)}" alt="${p.title}"></div>
    <div class="p-body">
      <dl>
        <dt>Type</dt><dd>${p.type}</dd>
