@@ -249,11 +249,11 @@ const P = [
  { id:'house-of-houses', n:'01', title:'House of Houses', type:'Residence for visiting researchers',
    place:'Berkeley Hills, California', year:'2026', term:'Fall 2026',
    course:'ARCH 100A Fundamentals of Architectural Design', school:'UC Berkeley', inst:'Ajay Manthripragada', team:'Individual',
-   hero:'hh-exterior', lede:'A three-story residence for visiting researchers at Lawrence Berkeley National Laboratory: six 800-square-foot units and a shared common room on a sloped site in the Berkeley hills.',
+   hero:'hh-exterior', lede:'A compact three-story residence for visiting researchers, organized to keep the building tight while giving each of its six units a distinct spatial experience.',
    text:[
-    'Researchers arrive in rotation for short stays, so the building balances six private units with a flexible common room for collective use. Each unit holds a bedroom, kitchen, living space and full bath, with two units accessible at ground level.',
-    'A central stair core ties the three levels together, and angled cuts in the roof bring daylight down through the circulation, as the interior perspectives show.',
-    'Following the studio’s approach to representation, the plans, sections and elevations are line only, without hatch or tone, and the perspectives work through light, shadow and texture rather than color or material.'],
+    'The project is organized around a nine-square grid of 16′ × 16′ cells and a secondary 16′ × 8′ soft grid. Two unit typologies are arranged in a compact cluster and shifted by a single cell of the secondary grid, generating interstitial voids that are then articulated through diagonal cuts.',
+    'The resulting triangular voids become the skylights, lightwells, entrance sequence, central circulation core and balconies. Each unit meets these voids differently, creating subtle variations in spatial experience while keeping the typologies consistent and the overall building compact.',
+    'Set on a sloped site in the Berkeley hills, the building houses six 800-square-foot units and a shared common room for researchers in residence at Lawrence Berkeley National Laboratory.'],
    images:[['hh-exterior','Exterior perspective'],['hh-render-a','Interior perspective'],['hh-render-b','Interior perspective']],
    drawings:[['hh-plan-a.png','Roof plan'],['hh-plan-b.png','Third floor plan'],['hh-plan-c.png','Second floor plan'],['hh-plan-d.png','Ground floor plan'],
      ['hh-oblique.png','Zero-degree oblique'],['hh-section-a.png','Section'],['hh-section-b.png','Section'],['hh-elev-a.png','Elevation'],['hh-elev-b.png','Elevation']]},
@@ -327,18 +327,10 @@ const P = [
     'By working the transitions between spaces through light and darkness, the church becomes a place for contemplation and introspection.'],
    images:[['04-int1','Interior'],['04-int2','Courtyard'],['04-model','Physical model, 1/16" = 1\'-0"']],
    drawings:[['04-objects','Pear, tape, cup — nave, narthex, sanctuary'],['04-axon','Exploded axonometric'],['04-plan.png','Floor plan'],['04-section.png','Short section']]},
- { id:'faux-liage', n:'08', title:'Faux-liage', type:'Public installation',
-   place:'—', year:'2024', term:'Spring 2024',
-   course:'ARCH 012A Visual Communications I', inst:'Ashley Gordon', team:'Individual',
-   hero:'05-hero', lede:'A public installation drawn from the way people move through and under foliage — to walk through, look through, sit beneath, and watch light and shadow.',
-   text:[
-    'The structure aggregates small modular units that stack and pack together. Vertical and horizontal openings are placed to allow free movement and airflow, and to open sightlines through the pavilion at every scale.'],
-   images:[['05-collage','Approach']],
-   drawings:[['05-zoning','Zoning — through, above, below'],['05-layers','Operative layers'],['05-plan.png','Floor plan'],['05-elev.png','Elevations and sections']]},
 ];
 
 const $=s=>document.querySelector(s);
-const WIDE=['hh-section-a.png','hh-section-b.png','hh-elev-a.png','hh-elev-b.png','00-long.png','01-section','02-section.png','02-sectional.png','04-section.png','05-elev.png','06-site.png','06-sections.png'];
+const WIDE=['hh-section-a.png','hh-section-b.png','hh-elev-a.png','hh-elev-b.png','00-long.png','01-section','02-section.png','02-sectional.png','04-section.png','06-site.png','06-sections.png'];
 const src=k=>'img/'+k+(/\.(png|jpg|webp)$/.test(k)?'':'.jpg');
 const fig=(k,c,cls='')=>`<figure class="plate ${cls}"><img loading="lazy" src="${src(k)}" alt="${c||''}">${c?`<figcaption>${c}</figcaption>`:''}</figure>`;
 
