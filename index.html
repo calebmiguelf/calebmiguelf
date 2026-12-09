@@ -331,7 +331,7 @@ const P = [
 ];
 
 const $=s=>document.querySelector(s);
-const WIDE=['hh-section-a.png','hh-section-b.png','hh-elev-a.png','hh-elev-b.png','00-long.png','01-section','02-section.png','02-sectional.png','04-section.png','06-site.png','06-sections.png'];
+const WIDE=['hh-exterior','hh-section-a.png','hh-section-b.png','hh-elev-a.png','hh-elev-b.png','00-long.png','01-section','02-section.png','02-sectional.png','04-section.png','06-site.png','06-sections.png'];
 const src=k=>'img/'+k+(/\.(png|jpg|webp)$/.test(k)?'':'.jpg');
 const fig=(k,c,cls='')=>`<figure class="plate ${cls}"><img loading="lazy" src="${src(k)}" alt="${c||''}">${c?`<figcaption>${c}</figcaption>`:''}</figure>`;
 
