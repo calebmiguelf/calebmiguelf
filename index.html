@@ -249,12 +249,13 @@ const P = [
  { id:'house-of-houses', n:'01', title:'House of Houses', type:'Residence for visiting researchers',
    place:'Berkeley Hills, California', year:'2026', term:'Fall 2026',
    course:'ARCH 100A Fundamentals of Architectural Design', school:'UC Berkeley', inst:'Ajay Manthripragada', team:'Individual',
-   hero:'hh-render-a', heroContain:true, lede:'A compact three-story residence for visiting researchers, organized to keep the building tight while giving each of its six units a distinct spatial experience.',
+   hero:'hh-model-3', lede:'A compact three-story residence for visiting researchers, organized to keep the building tight while giving each of its six units a distinct spatial experience.',
    text:[
     'The project is organized around a nine-square grid of 16′ × 16′ cells and a secondary 16′ × 8′ soft grid. Two unit typologies are arranged in a compact cluster and shifted by a single cell of the secondary grid, generating interstitial voids that are then articulated through diagonal cuts.',
     'The resulting triangular voids become the skylights, lightwells, entrance sequence, central circulation core and balconies. Each unit meets these voids differently, creating subtle variations in spatial experience while keeping the typologies consistent and the overall building compact.',
     'Set on a sloped site in the Berkeley hills, the building houses six 800-square-foot units and a shared common room for researchers in residence at Lawrence Berkeley National Laboratory.'],
    images:[['hh-exterior','Exterior perspective'],['hh-render-a','Interior perspective'],['hh-render-b','Interior perspective']],
+   models:[['hh-model-1','Slice model and full model'],['hh-model-2','Full model'],['hh-model-3','Slice model'],['hh-model-4','Slice model'],['hh-model-5','Slice model'],['hh-model-6','Slice model']],
    drawings:[['hh-plan-a.png','Roof plan'],['hh-plan-b.png','Third floor plan'],['hh-plan-c.png','Second floor plan'],['hh-plan-d.png','Ground floor plan'],
      ['hh-oblique.png','Zero-degree oblique'],['hh-section-a.png','Section'],['hh-section-b.png','Section'],['hh-elev-a.png','Elevation'],['hh-elev-b.png','Elevation']]},
  { id:'room-in-room', n:'02', title:'Room in Room', type:'Student lounge',
@@ -390,7 +391,7 @@ function project(p){
      </dl>
      <div class="text"><p class="lede">${p.lede}</p>${p.text.map(t=>`<p>${t}</p>`).join('')}${subs}</div>
    </div>
-   ${sec('Process',p.process,true,true)}${sec('Images',p.images)}${sec('Drawings',p.drawings,true)}
+   ${sec('Process',p.process,true,true)}${sec('Images',p.images)}${sec('Models',p.models)}${sec('Drawings',p.drawings,true)}
    <div class="pager">
      <a href="#${prev.id}"><small>Previous</small>${prev.n} ${prev.title}</a>
      <a href="#${next.id}"><small>Next</small>${next.n} ${next.title}</a>
