@@ -272,7 +272,7 @@ const P = [
  { id:'in-memory', n:'03', title:'In Memory', type:'Multi-site resilience network',
    place:'Pasadena & Altadena, California', year:'2025', term:'Fall 2025',
    course:'ARCH 020B Architectural Design', inst:'Gregory Zamora', team:'Individual', shown:'PLAT|FORM 2026, Gensler Los Angeles',
-   hero:'01-hero', lede:'A three-building resilience network for Pasadena and Altadena — a community center, an emergency response center, and a housing and small-business incubator — designed in response to the Eaton Fire.',
+   hero:'01-hero-hq', lede:'A three-building resilience network for Pasadena and Altadena — a community center, an emergency response center, and a housing and small-business incubator — designed in response to the Eaton Fire.',
    text:[
     'The project’s conceptual focus is memory. Site research revealed a recurring theme of loss across all three sites: events of destruction that leave traces on the urban fabric, much like the formation of memory. That formation was articulated in three stages — catalyst, the event that initiates memory; memory, what remains afterward; and clarity, the insight gained through reflection.',
     'The stages set the spatial qualities of the program: catalyst spaces are solid, memory spaces are flexible, and clarity spaces are semi-flexible. Layers of concrete, glass and polycarbonate shift throughout each building, producing varying degrees of transparency and opacity that tie the concept directly to the material.',
@@ -281,8 +281,8 @@ const P = [
      ['Main Site','Community Center, Old Town Pasadena','The anchor of the network addresses a history of streets widened at the cost of historic façades. Circulation carries occupants vertically through catalyst, memory and clarity.'],
      ['Satellite A','Emergency Response Center, Pasadena','Beside the 210 freeway, the building can be crossed without obstruction from parking lot to street, bridging communities divided by an urban scar.'],
      ['Satellite B','Housing & Small Business Incubator, Altadena','In Farnsworth Park, memory and clarity spaces sit on the ground floor, leaving room for rebuilding, reinterpretation and regrowth after the fire.']],
-   images:[['01-interior','Main Site, interior'],['01-sata','Satellite A, exterior'],['01-sata-corridor','Satellite A, passage'],
-     ['01-satb-interior','Satellite B, interior'],['01-satb','Satellite B, exterior'],['01-collage','Site research collage']],
+   images:[['01-interior-hq','Main Site, interior'],['01-sata-hq','Satellite A, exterior'],['01-sata-corridor-hq','Satellite A, passage'],
+     ['01-satb-interior-hq','Satellite B, interior'],['01-satb-hq','Satellite B, exterior'],['01-collage','Site research collage']],
    drawings:[['01-map','Network map'],['01-altadena','Altadena, remaining and destroyed structures'],['01-siteplan','Main Site, site plan'],
      ['01-iso','Main Site, isometric view'],['01-plans','Main Site, floor plans 1 and 3'],['01-axon.png','Main Site, exploded axonometric'],
      ['01-section','Main Site, section A'],['01-sata-plans','Satellite A, floor plans 1 and 2'],['01-satb-plans.png','Satellite B, floor plans 1 and 2']]},
@@ -295,7 +295,7 @@ const P = [
     'In the commercial level, bifold doors blur interior and exterior while ribbed glass gives the sense of moving through vapor or steam; it is the building’s point of connection with the city.'],
    images:[['02-commercial','Commercial space'],['02-community','Community room'],['02-apartments','Apartments, exterior'],
      ['02-model','Physical model, 1/16" = 1\'-0"']],
-   drawings:[['02-site','Site plan'],['02-process.png','Formal process — carve, shift, cut, offset'],['02-plans.png','Floor plans -1 and 0'],
+   drawings:[['02-site','Site plan'],['02-process.png','Formal process — carve, shift, cut, offset'],['02-plan-m1.png','Floor plan -1'],['02-plan-0.png','Floor plan 0'],['02-plan-1.png','Floor plan 1'],
      ['02-circulation.png','Exploded axonometric, circulation'],['02-sectional.png','Sectional diagram — mist, water, ice'],
      ['02-materials','Program and materials'],['02-section.png','Section 1']]},
  { id:'take-pavilion', n:'05', title:'Take', type:'Prefabricated pavilion',
@@ -331,7 +331,7 @@ const P = [
 ];
 
 const $=s=>document.querySelector(s);
-const WIDE=['hh-exterior','hh-section-a.png','hh-section-b.png','hh-elev-a.png','hh-elev-b.png','00-long.png','01-section','02-section.png','02-sectional.png','04-section.png','06-site.png','06-sections.png'];
+const WIDE=['02-plan-m1.png','02-plan-0.png','02-plan-1.png','hh-exterior','hh-section-a.png','hh-section-b.png','hh-elev-a.png','hh-elev-b.png','00-long.png','01-section','02-section.png','02-sectional.png','04-section.png','06-site.png','06-sections.png'];
 const src=k=>'img/'+k+(/\.(png|jpg|webp)$/.test(k)?'':'.jpg');
 const fig=(k,c,cls='')=>`<figure class="plate ${cls}"><img loading="lazy" src="${src(k)}" alt="${c||''}">${c?`<figcaption>${c}</figcaption>`:''}</figure>`;
 
